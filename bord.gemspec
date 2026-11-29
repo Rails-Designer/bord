@@ -7,7 +7,7 @@ Gem::Specification.new do |spec|
   spec.email = ["developers@railsdesigner.com"]
   spec.homepage = "https://railsdesigner.com/open-source/bord/"
   spec.summary = "A Rails engine for configurable dashboard widgets."
-  spec.description = "Bord provides a dashboard at /bord with metrics, lists, sections, record pages and server-side actions."
+  spec.description = "A Rails engine for a dashboard with metrics, lists, categories and pages. Every widget runs your own code: ActiveRecord queries, Stripe calls, Good Job stats, Action Mailbox records."
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.4"
 
