@@ -4,14 +4,10 @@ A Rails engine for a dashboard with metrics, lists, categories and pages. Every 
 
 ![Bord - Rails engine for a customisable dashboard](https://raw.githubusercontent.com/Rails-Designer/bord/HEAD/.github/cover.jpg)
 
-**Sponsored By [Rails Designer](https://railsdesigner.com/)**
+**Sponsored By [Spinal CMS](https://spinalcms.com/)**
 
-<a href="https://railsdesigner.com/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rails-Designer/bord/HEAD/.github/logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rails-Designer/bord/HEAD/.github/logo-light.svg">
-    <img alt="Rails Designer" src="https://raw.githubusercontent.com/Rails-Designer/bord/HEAD/.github/logo-light.svg" width="240" style="max-width: 100%;">
-  </picture>
+<a href="https://spinalcms.com/" target="_blank">
+  <img alt="Spinal CMS icon" src="https://raw.githubusercontent.com/Rails-Designer/bord/HEAD/.github/spinalcms.svg" height="80" style="max-width: 100%;">
 </a>
 
 ## Getting started
