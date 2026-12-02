@@ -99,6 +99,8 @@ module Bord
 
       assert_equal "ID", field.dig("data", "label")
       assert_equal "1", field.dig("data", "value")
+      assert_equal "#page-detail .details", field["targets"]
+      refute field.key?("target")
     end
 
     test "show returns record links" do

@@ -24,7 +24,7 @@ module Bord
           fields.each do |field|
             attract_actions << {
               action: "append",
-              target: "#page-detail .details",
+              targets: "#page-detail .details",
               template: "bord-page-field",
               data: {label: field[:label], value: field[:value]}
             }
